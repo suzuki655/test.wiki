@@ -2,5 +2,5 @@
 
 [[ドキュメント|docs]]
 
-[外部リンク](http://www.google.co.jp)
+[外部リンク](http://www.hogehoge)
 
